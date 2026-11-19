@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>임현아 | 웹 퍼블리셔 포트폴리오</title>
+  <meta name="description" content="웹접근성과 UI 최적화로 사용자 경험을 높이는 10년 차 웹 퍼블리셔 임현아의 포트폴리오입니다.">
+  <meta name="author" content="임현아">
+
+  <!-- 링크 공유 시 미리보기 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="임현아 | 웹 퍼블리셔 포트폴리오">
+  <meta property="og:description" content="웹접근성 가이드 수립과 심사 대응, 유지보수를 고려한 마크업 구조 설계. LG전자 · 현대백화점 · 키움증권 · 하나은행 프로젝트 경험.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- 아이콘 -->
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="ico-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="ico-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m0 0-6-6m6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ico-link" viewBox="0 0 24 24"><path d="M7 17 17 7m0 0H8m9 0v9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ico-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="ico-top" viewBox="0 0 24 24"><path d="M12 20V5m0 0-6 6m6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="header" id="top">
+    <div class="inner">
+      <div class="header__bar">
+        <a class="header__logo" href="#top">임현아 <span>Web Publisher</span></a>
+        <button class="btn-menu" type="button" aria-controls="gnb" aria-expanded="false">
+          <span class="btn-menu__line"></span>
+          <span class="blind">메뉴 열기</span>
+        </button>
+        <nav class="gnb" id="gnb" aria-label="주 메뉴">
+          <ul class="gnb__list">
+            <li><a class="gnb__link" href="#about">소개</a></li>
+            <li><a class="gnb__link" href="#strengths">강점</a></li>
+            <li><a class="gnb__link" href="#career">경력</a></li>
+            <li><a class="gnb__link gnb__link--point" href="#contact">연락하기</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 메인 비주얼 -->
+    <section class="visual" aria-labelledby="visual-title">
+      <div class="inner">
+        <div class="visual__top">
+          <p class="visual__badge"><span class="visual__dot" aria-hidden="true"></span>10년 차 웹 퍼블리셔 · 서울/경기</p>
+          <!-- <p class="visual__time">Seoul, KR · <time class="js-clock">--:--</time></p>? -->
+        </div>
+
+        <h1 class="visual__title" id="visual-title">
+          <span class="visual__line"><span>보기 좋게 만들고,</span></span>
+          <span class="visual__line"><span><em class="visual__tag"><svg aria-hidden="true"><use href="#ico-star"/></svg>웹접근성</em><strong class="visual__serif">누구나</strong> 쓰기 좋게</span></span>
+          <span class="visual__line"><span>완성합니다.</span></span>
+        </h1>
+
+        <div class="visual__bottom">
+          <div class="visual__desc">
+            <div class="visual__lead">
+              <p>웹접근성과 UI 최적화로 사용자 경험을 높이는 10년 차 웹 퍼블리셔 임현아입니다.</p>
+              <p>웹접근성 가이드 수립과 심사 대응 경험을 바탕으로, 유지보수를 고려한 재사용성 높은 마크업과 스타일 구조를 설계합니다.</p>
+              <p>LG전자, 현대백화점, 키움증권, 하나은행 등 대기업과 금융권 프로젝트의 구축과 운영을 수행했습니다.</p>
+            </div>
+            <div class="btn-group">
+              <a class="btn btn--fill" href="#contact">연락하기 <svg aria-hidden="true"><use href="#ico-arrow-right"/></svg></a>
+              <a class="btn" href="#career">경력 보기</a>
+            </div>
+          </div>
+
+          <div class="visual__emblem" aria-hidden="true">
+            <svg class="visual__emblem-text" viewBox="0 0 200 200">
+              <defs><path id="emblem-path" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+              <text><textPath href="#emblem-path">WEB PUBLISHER · A11Y · SINCE 2017 · </textPath></text>
+            </svg>
+            <span class="visual__emblem-core"><svg><use href="#ico-star"/></svg></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 참여 프로젝트 롤링 -->
+    <div class="marquee">
+      <p class="blind">참여 프로젝트: LG전자, 현대백화점 ARKET, 키움증권, 하나은행, K2 Korea</p>
+      <div class="marquee__track" aria-hidden="true">
+        <ul class="marquee__list">
+          <li class="marquee__label">Worked on</li>
+          <li>LG전자</li>
+          <li>현대백화점 ARKET</li>
+          <li>키움증권</li>
+          <li>하나은행</li>
+          <li>K2 Korea</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 소개 -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="inner">
+        <div class="section__head">
+          <h2 class="section__title" id="about-title">About</h2>
+          <p class="section__desc">기획 · 디자인 · 개발 간 요구사항을 정확히 반영하는 협업 중심의 퍼블리셔입니다.</p>
+        </div>
+
+        <div class="about">
+          <div class="about__card about__card--intro reveal">
+            <span class="label">Profile</span>
+            <div class="about__intro">
+              <h3>웹 접근성 표준을 지키면서, 디자인과 기능이 조화로운 UI를 만듭니다.</h3>
+              <p>Sass와 Gulp 같은 자동화 도구로 코드를 정리하고, 반응형 웹과 다크모드 적용, 접근성 심사 대응까지 경험했습니다. 요구사항을 명확히 파악하고 기술적인 해결책을 먼저 제시하는 방식으로 일합니다.</p>
+            </div>
+          </div>
+
+          <div class="about__card about__card--exp reveal">
+            <span class="label">Experience</span>
+            <div>
+              <p class="about__num">10<small>년 차</small></p>
+              <p class="about__note">2017년부터 구축과 운영을 함께 경험했습니다.</p>
+            </div>
+          </div>
+
+          <div class="about__card about__card--a11y reveal">
+            <span class="label">Accessibility</span>
+            <div class="a11y">
+              <h3 class="a11y__title">접근성 기준을 코드 단위에서 지킵니다.</h3>
+              <pre class="code"><span class="code__file">menu-button.html</span><code>&lt;<b>button</b> <i>type</i>="button"
+  <i>aria-expanded</i>="false"
+  <i>aria-controls</i>="gnb"&gt;
+  메뉴
+&lt;/<b>button</b>&gt;</code></pre>
+              <ul class="a11y__list">
+                <li>시맨틱 마크업과 WAI-ARIA 속성 적용</li>
+                <li>키보드 탐색 순서와 포커스 표시 보장</li>
+                <li>명도 대비 · 대체 텍스트 · 폼 레이블 제공</li>
+                <li>LG ThinQ Taste 웹접근성 심사 완료</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about__card about__card--project reveal">
+            <span class="label">Projects</span>
+            <ul class="about__project">
+              <li>LG전자 멤버스</li>
+              <li>LG ThinQ Taste</li>
+              <li>현대백화점 ARKET</li>
+              <li>K2 Korea</li>
+              <li>키움증권 퇴직연금</li>
+              <li>하나은행 RCMS</li>
+              <li>Finansia 증권 MTS</li>
+              <li>CHECKIE 안전점검 앱</li>
+            </ul>
+          </div>
+
+          <div class="about__card about__card--stack reveal">
+            <span class="label">Skill</span>
+            <div class="skill">
+              <div class="skill__group">
+                <h3 class="skill__title">Markup · Style</h3>
+                <ul class="skill__list">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>Sass / SCSS</li>
+                  <li>Bootstrap</li>
+                  <li>반응형 웹</li>
+                </ul>
+              </div>
+              <div class="skill__group">
+                <h3 class="skill__title">Script</h3>
+                <ul class="skill__list">
+                  <li>JavaScript</li>
+                  <li>jQuery</li>
+                </ul>
+              </div>
+              <div class="skill__group">
+                <h3 class="skill__title">Workflow</h3>
+                <ul class="skill__list">
+                  <li>Gulp</li>
+                  <li>Git / GitHub</li>
+                  <li>Jira</li>
+                  <li>VSCode</li>
+                </ul>
+              </div>
+              <div class="skill__group">
+                <h3 class="skill__title">Design Handoff</h3>
+                <ul class="skill__list">
+                  <li>Figma</li>
+                  <li>Zeplin</li>
+                </ul>
+              </div>
+              <div class="skill__group">
+                <h3 class="skill__title">Enterprise UI</h3>
+                <ul class="skill__list">
+                  <li>Nexacro</li>
+                  <li>xFrame</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 강점 -->
+    <section class="section" id="strengths" aria-labelledby="strengths-title">
+      <div class="inner">
+        <div class="section__head">
+          <h2 class="section__title" id="strengths-title">Strengths</h2>
+          <p class="section__desc">현업에서 쌓아 온 강점을 네 가지로 정리했습니다.</p>
+        </div>
+
+        <div class="strength">
+          <article class="strength__item">
+            <span class="strength__num">01</span>
+            <div>
+              <h3 class="strength__title">웹접근성</h3>
+              <p class="strength__desc">접근성 구현 기준을 수립하고, 팀 단위로 일관되게 적용되도록 표준화합니다.</p>
+            </div>
+            <ul class="strength__list">
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>LG전자 회원플랫폼 접근성 가이드 · 예시 코드 작성</li>
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>LG ThinQ Taste 웹접근성 심사 완료</li>
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>LG전자 멤버스 주요 페이지 접근성 개선</li>
+            </ul>
+          </article>
+          <article class="strength__item">
+            <span class="strength__num">02</span>
+            <div>
+              <h3 class="strength__title">유지보수 쉬운 구조</h3>
+              <p class="strength__desc">모듈 단위로 구조화하고 공통 요소를 분리해 코드 중복을 최소화합니다.</p>
+            </div>
+            <ul class="strength__list">
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>기존 CSS를 Sass로 전환해 모듈화</li>
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>Gulp로 HTML 공통 영역을 묶어 중복 제거</li>
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>키움증권 퍼블리싱 가이드 작성</li>
+            </ul>
+          </article>
+          <article class="strength__item">
+            <span class="strength__num">03</span>
+            <div>
+              <h3 class="strength__title">협업과 리드</h3>
+              <p class="strength__desc">퍼블리싱 일정과 개발 환경을 관리하고, 직군 간 요구사항을 조율합니다.</p>
+            </div>
+            <ul class="strength__list">
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>CHECKIE 퍼블리싱 PL, 일정 조율</li>
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>Node.js + Express 기반 작업 환경 세팅</li>
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>K2 Korea 이벤트 기획, 개발팀과 협업 적용</li>
+            </ul>
+          </article>
+          <article class="strength__item">
+            <span class="strength__num">04</span>
+            <div>
+              <h3 class="strength__title">넓은 도메인 경험</h3>
+              <p class="strength__desc">커머스, 금융 내부 시스템, 공공 플랫폼, 앱 웹뷰 등 다양한 도메인을 경험했습니다.</p>
+            </div>
+            <ul class="strength__list">
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>쇼핑몰 구축 · 4년 운영 (현대백화점 ARKET, K2 Korea)</li>
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>금융 시스템 · MTS (하나은행, 키움증권)</li>
+              <li><svg aria-hidden="true"><use href="#ico-star"/></svg>넥사크로 · xFrame 기업용 UI 도구</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 경력 · 프로젝트 -->
+    <section class="section" id="career" aria-labelledby="career-title">
+      <div class="inner">
+        <div class="section__head">
+          <h2 class="section__title" id="career-title">Experience</h2>
+          <p class="section__desc">대기업, 금융권, 이커머스 등 다양한 프로젝트에 참여했습니다.</p>
+        </div>
+
+        <ol class="exp">
+          <li class="exp__item reveal">
+            <div class="exp__company">
+              <p class="exp__period">2026.08 – 2026.10</p>
+              <h3 class="exp__title">경남교육청 미래교육 플랫폼</h3>
+              <p class="exp__belong">(주)링인터랙티브 · UI/UX 프리랜서</p>
+            </div>
+            <ul class="exp__projects">
+            <li>
+              <div class="exp__project">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">미래교육 플랫폼 아이톡톡 고도화</h4>
+                  <p class="exp__project-date">2026.08 – 10</p>
+                  <p class="exp__project-desc">교육청 플랫폼 고도화 구축 퍼블리싱. 웹표준과 웹접근성 기준을 적용했습니다.</p>
+                  <p class="exp__project-tech">HTML5 · SCSS · JavaScript · 웹접근성</p>
+                </div>
+              </div>
+            </li>
+            </ul>
+          </li>
+          <li class="exp__item reveal">
+            <div class="exp__company">
+              <p class="exp__period">2026.05 – 2026.07</p>
+              <h3 class="exp__title">하나은행 RCMS 지원시스템</h3>
+              <p class="exp__belong">(주)시온솔루션 · 프리랜서</p>
+            </div>
+            <ul class="exp__projects">
+            <li>
+              <div class="exp__project">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">RCMS 지원시스템 고도화 <span class="state">보안상 화면 비공개</span></h4>
+                  <p class="exp__project-date">2026.05 – 07</p>
+                  <p class="exp__project-desc">통합단말 내부 시스템 화면 구축</p>
+                  <p class="exp__project-tech">HTML5 · CSS3 · JavaScript · xFrame</p>
+                </div>
+              </div>
+            </li>
+            </ul>
+          </li>
+          <li class="exp__item reveal">
+            <div class="exp__company">
+              <p class="exp__period">2025.04 – 2026.03</p>
+              <h3 class="exp__title">키움증권 · Finansia 증권</h3>
+              <p class="exp__belong">(주)이랜서 · 프리랜서</p>
+            </div>
+            <ul class="exp__projects">
+            <li>
+              <div class="exp__project">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">키움증권 퇴직연금 시스템 구축 <span class="state">보안상 화면 비공개</span></h4>
+                  <p class="exp__project-date">2025.08 – 2026.03</p>
+                  <p class="exp__project-desc">퍼블리싱 가이드 작성 및 퇴직연금 시스템 화면 퍼블리싱</p>
+                  <p class="exp__project-tech">HTML5 · CSS3 · JavaScript</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="exp__project">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">태국 Finansia 증권사 MTS 구축 <span class="state">보안상 화면 비공개</span></h4>
+                  <p class="exp__project-date">2025.04 – 07</p>
+                  <p class="exp__project-desc">다우기술(키움증권) 프로젝트. 해외 증권사 모바일 트레이딩 앱(MTS) 화면 퍼블리싱</p>
+                  <p class="exp__project-tech">HTML5 · CSS3 · JavaScript</p>
+                </div>
+              </div>
+            </li>
+            </ul>
+          </li>
+          <li class="exp__item reveal">
+            <div class="exp__company">
+              <p class="exp__period">2022.03 – 2025.03</p>
+              <h3 class="exp__title">LG전자 회원플랫폼팀</h3>
+              <p class="exp__belong">(주)캐빈시스템 · 프리랜서</p>
+            </div>
+            <ul class="exp__projects">
+            <li>
+              <a class="exp__project exp__project--link" href="https://kr.lgemembers.com/" target="_blank" rel="noopener" title="새 창 열림">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">LG전자 멤버스 웹 · 앱 운영</h4>
+                  <p class="exp__project-date">2023.02 – 2025.03</p>
+                  <p class="exp__project-desc">주요 페이지의 접근성 준수 수준을 높이고, CSS를 Sass로 전환해 모듈화했습니다. Gulp로 HTML 공통 영역을 정리했습니다.</p>
+                  <p class="exp__project-tech">HTML5 · SCSS · JavaScript · Gulp · 웹접근성</p>
+                </div>
+                <span class="exp__icon"><svg aria-hidden="true"><use href="#ico-link"/></svg><span class="blind">새 창으로 사이트 열기</span></span>
+              </a>
+            </li>
+            <li>
+              <div class="exp__project">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">회원플랫폼 접근성 가이드 작성</h4>
+                  <p class="exp__project-date">2022.11 – 2023.01</p>
+                  <p class="exp__project-desc">작업자가 바로 적용할 수 있는 접근성 가이드와 예시 코드를 작성해 구현 방식을 표준화했습니다.</p>
+                  <p class="exp__project-tech">HTML5 · SCSS · JavaScript · 웹표준 · 웹접근성</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="exp__project">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">LG ThinQ Taste 구축 <span class="state">현재 서비스 종료</span></h4>
+                  <p class="exp__project-date">2022.03 – 10</p>
+                  <p class="exp__project-desc">ThinQ 앱 안의 레시피 공유 플랫폼 구축. 웹접근성 심사를 완료했습니다.</p>
+                  <p class="exp__project-tech">HTML5 · SCSS · JavaScript · Gulp</p>
+                </div>
+              </div>
+            </li>
+            </ul>
+          </li>
+          <li class="exp__item reveal">
+            <div class="exp__company">
+              <p class="exp__period">2017.02 – 2022.02</p>
+              <h3 class="exp__title">현대백화점 ARKET · K2 Korea</h3>
+              <p class="exp__belong">(주)아이디알시스템 · UI/UX팀 대리 · 정규직</p>
+            </div>
+            <ul class="exp__projects">
+            <li>
+              <a class="exp__project exp__project--link" href="https://www.arket.com/ko-kr" target="_blank" rel="noopener" title="새 창 열림">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">현대백화점 ARKET 온라인 쇼핑몰 구축</h4>
+                  <p class="exp__project-date">2021.06 – 08</p>
+                  <p class="exp__project-desc">더현대닷컴 플랫폼 기반. 글로벌 디자인 가이드를 국내 환경에 맞춰 반응형으로 구현했습니다.</p>
+                  <p class="exp__project-tech">HTML5 · SCSS · JavaScript · Gulp · 반응형</p>
+                </div>
+                <span class="exp__icon"><svg aria-hidden="true"><use href="#ico-link"/></svg><span class="blind">새 창으로 사이트 열기</span></span>
+              </a>
+            </li>
+            <li>
+              <div class="exp__project">
+                <div class="exp__project-body">
+                  <h4 class="exp__project-title">K2 Korea 그룹 사이트 운영 <span class="state">리뉴얼되어 현재 종료</span></h4>
+                  <p class="exp__project-date">2017.02 – 2021.05</p>
+                  <p class="exp__project-desc">SAP Hybris 기반 사이트 운영과 UI 개선. 고객 유입 이벤트를 기획하고 개발팀과 협업해 적용했습니다.</p>
+                  <p class="exp__project-tech">HTML5 · CSS3 · jQuery · JavaScript</p>
+                </div>
+              </div>
+            </li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 class="etc__title">그 밖의 프로젝트 <span lang="en">Other works</span></h3>
+        <ul class="etc">
+          <li><strong>아이디알시스템 홈페이지 운영</strong> <span>자사 홈페이지</span> <em>2021</em></li>
+          <li><strong>코로나 검사 결과 · 증명 페이지 구축</strong> <span>씨젠의료재단</span> <em>2021</em></li>
+          <li><strong>가치삽시다 쇼핑몰 운영</strong> <span>중소기업유통센터</span> <em>2021</em></li>
+          <li><strong>CHECKIE 안전점검관리 앱 구축</strong> <span>아이디알시스템 · 퍼블리싱 PL</span> <em>2021</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 연락처 -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="inner">
+        <div class="contact js-spotlight">
+          <h2 class="contact__title" id="contact-title">Let's work<br>together.</h2>
+          <div class="contact__bottom">
+            <p class="contact__desc">경력기술서가 필요하시면 메일로 보내 드립니다.</p>
+            <div class="contact__mail">
+              <p class="contact__address">mlmhusdk@hanmail.net</p>
+              <button class="btn-copy js-copy" type="button" data-copy="mlmhusdk@hanmail.net"><svg aria-hidden="true"><use href="#ico-copy"/></svg><span class="js-copy-text">메일 주소 복사</span></button>
+              <p class="blind js-copy-status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="inner">
+      <p>© 2026 임현아 · Web Publisher · 서울 / 경기</p>
+    </div>
+  </footer>
+
+  <a class="btn-top" href="#top"><svg aria-hidden="true"><use href="#ico-top"/></svg>TOP<span class="blind">맨 위로 이동</span></a>
+</body>
+</html>
