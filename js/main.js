@@ -46,8 +46,8 @@
       track.appendChild(item.cloneNode(true));
     });
 
-    // 화면 너비와 관계없이 일정한 속도(초당 65px)로 흐르게 함
-    track.style.animationDuration = Math.round(track.scrollWidth / 2 / 65) + 's';
+    // 화면 너비와 관계없이 일정한 속도(초당 40px)로 흐르게 함
+    track.style.animationDuration = Math.round(track.scrollWidth / 2 / 40) + 's';
   }
 
   // 메일 주소 복사
