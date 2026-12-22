@@ -31,24 +31,6 @@
     });
   }
 
-  // 서울 시각 표시
-  var clock = document.querySelector('.js-clock');
-
-  function updateClock() {
-    if (!clock) return;
-    var time = new Intl.DateTimeFormat('ko-KR', {
-      hour: '2-digit',
-      minute: '2-digit',
-      hour12: false,
-      timeZone: 'Asia/Seoul'
-    }).format(new Date());
-    clock.textContent = time;
-    clock.setAttribute('datetime', time);
-  }
-
-  updateClock();
-  setInterval(updateClock, 20000);
-
   // 롤링: 끊김 없이 이어지도록 목록 복제
   var track = document.querySelector('.marquee__track');
 
@@ -63,6 +45,9 @@
     Array.prototype.slice.call(track.children).forEach(function (item) {
       track.appendChild(item.cloneNode(true));
     });
+
+    // 화면 너비와 관계없이 일정한 속도(초당 65px)로 흐르게 함
+    track.style.animationDuration = Math.round(track.scrollWidth / 2 / 65) + 's';
   }
 
   // 메일 주소 복사

@@ -353,12 +353,6 @@ button:focus-visible {
   animation: pulse 2s infinite;
 }
 
-.visual__time {
-  color: var(--c-gray);
-  font-family: var(--f-mono);
-  letter-spacing: 0.02em;
-}
-
 .visual__title {
   font-size: clamp(42px, 8.6vw, 128px);
   font-weight: 800;
